@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x402-agent-kit"
+version = "0.1.0"
+description = "Pay for any API with USDC on Base. The x402 client SDK for AI agents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "hypeprinter007-stack" },
+]
+keywords = ["x402", "usdc", "base", "ai-agent", "crewai", "langchain", "payments"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "x402[evm]",
+    "httpx",
+    "eth-account",
+]
+
+[project.urls]
+Homepage = "https://github.com/hypeprinter007-stack/x402-agent-kit"
+Documentation = "https://github.com/hypeprinter007-stack/x402-agent-kit#readme"
+Repository = "https://github.com/hypeprinter007-stack/x402-agent-kit"
+
+[project.optional-dependencies]
+crewai = ["crewai"]
+langchain = ["langchain-core", "pydantic"]
+
+[tool.setuptools.packages.find]
+include = ["x402_agent_kit*"]
